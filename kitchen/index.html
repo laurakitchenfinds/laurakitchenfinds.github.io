@@ -4,48 +4,46 @@
 <title>Laura</title>
 <meta name="robots" content="noindex">
 <style>
-:root{--accent:#C8553D;--ink:#1f1a17;--muted:#7a706a;--bg:#faf7f2}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:560px;margin:0 auto;padding:28px 12px 36px}
-header{text-align:center;margin-bottom:18px}
-.av{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 10px #0002}
-h1{font-size:22px;margin:10px 0 4px}
-.sub{margin:0;font-weight:700;letter-spacing:.06em;font-size:12px;text-transform:uppercase;color:var(--accent)}
-.find{margin:16px 4px 14px}
-.find input{width:100%;font-size:16px;padding:11px 14px;border:1px solid #e6ddd3;border-radius:999px;background:#fff}
-.find input:focus{outline:none;border-color:var(--accent)}
-.grid{display:grid;grid-template-columns:1fr;gap:10px}
-.card{position:relative;display:flex;align-items:center;gap:12px;padding:8px;border-radius:14px;overflow:hidden;background:#fff;color:inherit;text-decoration:none;box-shadow:0 1px 4px #0001}
-.card img,.ph{flex:none;display:block;width:84px;height:84px;border-radius:10px;object-fit:cover}
-.ph{display:grid;place-items:center;padding:6px;text-align:center;font-weight:800;font-size:11px;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,#fff)}
-.tag{position:absolute;top:7px;right:7px;background:#000a;color:#fff;font-size:10px;font-weight:600;padding:2px 6px;border-radius:6px}
-.cap{display:block;flex:1;min-width:0;font-weight:600;font-size:15px;line-height:1.3}
-.cap small{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:2px}
-footer{margin-top:22px;text-align:center;font-size:11px;color:var(--muted)}
-.empty{color:var(--muted);text-align:center;display:none}
+:root{--accent:#C8553D;--ink:#111418;--muted:#5d636b;--page:#e9ebef;--panel:#f3f4f6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{background:var(--page)}
+body{margin:0;color:var(--ink);font:16px/1.4 Inter,"SF Pro Text",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:580px;margin:0 auto;min-height:100vh;background:var(--panel);padding:40px 18px 28px}
+@media(min-width:620px){body{padding:24px 0}main{min-height:0;border-radius:28px;box-shadow:0 10px 40px #0000001a}}
+header{text-align:center;margin-bottom:28px}
+.av{width:96px;height:96px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 14px}
+h1{font-size:20px;font-weight:800;margin:0 0 6px;letter-spacing:-.01em}
+.sub{margin:0;font-size:15px;font-weight:500;color:#2b3036}
+.soc{display:flex;justify-content:center;gap:18px;margin-top:14px}
+.soc a{color:var(--ink);display:grid;place-items:center;transition:transform .15s}
+.soc a:hover{transform:scale(1.1)}
+.soc svg{width:28px;height:28px}
+.list{display:grid;gap:12px}
+.card{display:flex;align-items:center;min-height:64px;padding:8px;border-radius:14px;background:#fff;color:var(--ink);text-decoration:none;
+ box-shadow:0 1px 2px #0000000f,0 2px 8px #0000000a;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px #00000017}
+.card:active{transform:scale(.985)}
+.card:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card img,.ph{flex:none;width:48px;height:48px;border-radius:8px;object-fit:cover;display:block}
+.ph{display:grid;place-items:center;font-weight:800;font-size:20px;color:var(--accent);background:color-mix(in srgb,var(--accent) 14%,#fff)}
+.cap{flex:1;min-width:0;text-align:center;font-weight:600;font-size:15.5px;padding:0 10px}
+.sp{flex:none;width:48px}
+footer{margin-top:30px;text-align:center;font-size:11.5px;color:var(--muted)}
 </style></head>
 <body><main>
-<header><img class="av" src="avatar.jpg" alt=""><h1>Laura</h1><p class="sub">Tap photos below to shop my videos</p></header>
-<div class="find"><input id="q" inputmode="search" placeholder="Search products" aria-label="Search products"></div>
-<div class="grid">
-<a class="card" data-s="1-cup freezer tray souper cubes" href="https://link.amazon/B0iXFMgjN" target="_blank" rel="sponsored noopener"><img src="img/kitchen-02.jpg?v=1796895979" alt="1-Cup Freezer Tray" loading="lazy"><span class="cap">1-Cup Freezer Tray</span></a>
-<a class="card" data-s="good grips 14-piece cookie press set oxo" href="https://link.amazon/B0iKU0OLJ" target="_blank" rel="sponsored noopener"><span class="ph">Good Grips 14-Piece Cookie Press Set</span><span class="cap">Good Grips 14-Piece Cookie Press Set</span></a>
-<a class="card" data-s="rapid egg cooker dash" href="https://link.amazon/B0ehXj06v" target="_blank" rel="sponsored noopener"><span class="ph">Rapid Egg Cooker</span><span class="cap">Rapid Egg Cooker</span></a>
-<a class="card" data-s="premium classic zester microplane" href="https://link.amazon/B085kev7f" target="_blank" rel="sponsored noopener"><span class="ph">Premium Classic Zester</span><span class="cap">Premium Classic Zester</span></a>
-<a class="card" data-s="freshforce garlic press chef&#x27;n" href="https://link.amazon/B0eQcpFt5" target="_blank" rel="sponsored noopener"><span class="ph">FreshForce Garlic Press</span><span class="cap">FreshForce Garlic Press</span></a>
-<a class="card" data-s="everplated oil mister cuisinart" href="https://link.amazon/B0iMO2hw1" target="_blank" rel="sponsored noopener"><span class="ph">Everplated Oil Mister</span><span class="cap">Everplated Oil Mister</span></a>
-<a class="card" data-s="milk frother wand zulay kitchen" href="https://link.amazon/B00TEEWuJ" target="_blank" rel="sponsored noopener"><span class="ph">Milk Frother Wand</span><span class="cap">Milk Frother Wand</span></a>
-<a class="card" data-s="snap n&#x27; strain kitchen gizmo" href="https://link.amazon/B048AodSw" target="_blank" rel="sponsored noopener"><span class="ph">Snap N&#x27; Strain</span><span class="cap">Snap N&#x27; Strain</span></a>
-<a class="card" data-s="pancake batter mixer &amp; dispenser whiskware" href="https://link.amazon/B02rqhMAi" target="_blank" rel="sponsored noopener"><span class="ph">Pancake Batter Mixer &amp; Dispenser</span><span class="cap">Pancake Batter Mixer &amp; Dispenser</span></a>
-<a class="card" data-s="magnetic microwave cover hover cover" href="https://link.amazon/B0cKmg16c" target="_blank" rel="sponsored noopener"><span class="ph">Magnetic Microwave Cover</span><span class="cap">Magnetic Microwave Cover</span></a>
-<a class="card" data-s="vegetable chopper (original pro) fullstar" href="https://link.amazon/B0eygGLot" target="_blank" rel="sponsored noopener"><span class="ph">Vegetable Chopper (Original Pro)</span><span class="cap">Vegetable Chopper (Original Pro)</span></a>
+<header><img class="av" src="avatar.jpg" alt=""><h1>Laura</h1><p class="sub">TAP PHOTOS BELOW TO SHOP MY VIDEOS</p></header>
+<div class="list">
+<a class="card" href="https://link.amazon/B0iXFMgjN" target="_blank" rel="sponsored noopener"><img src="img/kitchen-02.jpg?v=1796895979" alt="" loading="lazy"><span class="cap">1-Cup Freezer Tray</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B0iKU0OLJ" target="_blank" rel="sponsored noopener"><span class="ph">G</span><span class="cap">Good Grips 14-Piece Cookie Press Set</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B0ehXj06v" target="_blank" rel="sponsored noopener"><span class="ph">R</span><span class="cap">Rapid Egg Cooker</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B085kev7f" target="_blank" rel="sponsored noopener"><span class="ph">P</span><span class="cap">Premium Classic Zester</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B0eQcpFt5" target="_blank" rel="sponsored noopener"><span class="ph">F</span><span class="cap">FreshForce Garlic Press</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B0iMO2hw1" target="_blank" rel="sponsored noopener"><span class="ph">E</span><span class="cap">Everplated Oil Mister</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B00TEEWuJ" target="_blank" rel="sponsored noopener"><span class="ph">M</span><span class="cap">Milk Frother Wand</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B048AodSw" target="_blank" rel="sponsored noopener"><span class="ph">S</span><span class="cap">Snap N&#x27; Strain</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B02rqhMAi" target="_blank" rel="sponsored noopener"><span class="ph">P</span><span class="cap">Pancake Batter Mixer &amp; Dispenser</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B0cKmg16c" target="_blank" rel="sponsored noopener"><span class="ph">M</span><span class="cap">Magnetic Microwave Cover</span><span class="sp"></span></a>
+<a class="card" href="https://link.amazon/B0eygGLot" target="_blank" rel="sponsored noopener"><span class="ph">V</span><span class="cap">Vegetable Chopper (Original Pro)</span><span class="sp"></span></a>
 </div>
-<p class="empty" id="empty">No match.</p>
 <footer>As an Amazon Associate I earn from qualifying purchases.</footer>
-</main><script>
-const q=document.getElementById('q'),items=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
-q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;
-items.forEach(a=>{const ok=!v||a.dataset.s.includes(v);a.style.display=ok?'':'none';if(ok)n++});
-empty.style.display=n?'none':'block'});
-</script></body></html>
+</main></body></html>
